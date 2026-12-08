@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tatpong Kongnoo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Tatpong<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="hero-subtitle">Portfolio &amp; Personal Space</p>
+        <h1 class="hero-title">Tatpong Kongnoo</h1>
+        <p class="hero-description">
+          Grade 11 Science-Mathematics Student passionate about
+          <strong>Robotics</strong> and <strong>Artificial Intelligence</strong>.
+          Building practical technology through curiosity, logic, and code.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Introduction</span>
+          <h2>About Me</h2>
+          <div class="gold-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Hello! I am <strong>Tatpong Kongnoo</strong>, a Grade 11 (Matthayom 5)
+              student in the Science-Mathematics program. My academic focus centers on
+              understanding how intelligent systems work and how hardware and software
+              come together to solve real-world problems.
+            </p>
+            <p>
+              I am particularly interested in <strong>Robotics</strong> and
+              <strong>Artificial Intelligence (AI)</strong>. This portfolio serves as a
+              central space to document my learning journey, showcase my projects, and
+              share my achievements as I continue to grow in technology and engineering.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <span class="highlight-label">Education</span>
+              <span class="highlight-value">Grade 11 (Science-Math)</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-label">Primary Interests</span>
+              <span class="highlight-value">Robotics &amp; Artificial Intelligence</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-label">Goal</span>
+              <span class="highlight-value">Continuous Learning &amp; Innovation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2>Skills</h2>
+          <div class="gold-line"></div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Robotics &amp; Hardware</h3>
+            <ul class="skill-list">
+              <li>Arduino &amp; Microcontrollers</li>
+              <li>Basic Electronics &amp; Sensors</li>
+              <li>Motor Control &amp; Automation</li>
+              <li>Circuit Prototyping</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>AI &amp; Programming</h3>
+            <ul class="skill-list">
+              <li>Python (Fundamentals)</li>
+              <li>C / C++ for Embedded Systems</li>
+              <li>Machine Learning Concepts</li>
+              <li>Problem Solving &amp; Algorithms</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Web &amp; Tools</h3>
+            <ul class="skill-list">
+              <li>HTML5, CSS3 &amp; JavaScript</li>
+              <li>Git &amp; GitHub Pages</li>
+              <li>Technical Documentation</li>
+              <li>Team Collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section (Populated from data.js) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Showcase</span>
+          <h2>Projects</h2>
+          <div class="gold-line"></div>
+        </div>
+        <div id="projects-grid" class="cards-grid">
+          <!-- Project cards are dynamically inserted here by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Certificates & Activities Section (Populated from data.js) -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Achievements</span>
+          <h2>Certificates &amp; Activities</h2>
+          <div class="gold-line"></div>
+        </div>
+        <div id="certificates-grid" class="cert-grid">
+          <!-- Certificate items are dynamically inserted here by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-container">
+        <div class="section-header">
+          <span class="section-tag">Connect</span>
+          <h2>Contact</h2>
+          <div class="gold-line"></div>
+        </div>
+        <p class="contact-text">
+          Feel free to reach out for academic collaborations, robotics projects, or
+          learning opportunities.
+        </p>
+        <div class="contact-box">
+          <span class="contact-label">Email</span>
+          <a href="mailto:tatpong.wk@gmail.com" class="contact-email">
+            tatpong.wk@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="current-year"></span> Tatpong Kongnoo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Load data first, then script -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
